@@ -100,9 +100,9 @@ As with the API calls used for VEP above, we used zero-shot scoring to obtain th
 
 From the initial readings of roughly 1000–2000 data points we obtained the following scatter plots:
 
-![Scatter plot for Evo-2]()
+![Scatter plot for Evo-2](https://github.com/Unknownerror-404/Ensembl_VEP_and_EVO2_Benchmark/blob/main/assets/Distribution_of_EVO-2_results.png)
 
-![Scatter plot for VEP]()
+![Scatter plot for VEP](https://github.com/Unknownerror-404/Ensembl_VEP_and_EVO2_Benchmark/blob/main/assets/PolyPhen_Score_Distribution.png)
 
 ---
 
