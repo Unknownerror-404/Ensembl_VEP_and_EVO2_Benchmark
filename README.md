@@ -129,11 +129,11 @@ Benchmarking for Evo-2 was conducted by comparing the results produced against t
 
 | Evaluation Criteria | Obtained Value |
 |:-------------------:|:---------------|
-| Precision           | --             |
-| Recall              | --             |
-| Accuracy            | --             |
-| AUC                 | --             |
-| F1-Score            | --             |
+| Precision           | 0.8182         |
+| Recall              | 0.8340         |
+| Accuracy            | 0.9046         |
+| Specificity         | 0.9309         |
+| F1-Score            | 0.8260         |
 
 With confusion matrix as follows:
-![Confusion Matrix for Evo-2]()
+![Confusion Matrix for Evo-2](https://github.com/Unknownerror-404/Ensembl_VEP_and_EVO2_Benchmark/blob/main/assets/cm_Evo-2.png)
