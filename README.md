@@ -121,7 +121,7 @@ Benchmarking for PolyPhen VEP was conducted by comparing the results produced ag
 | F1-Score            | 0.7291             |
 
 With confusion matrix as follows:
-![Confusion Matrix for VEP]()
+![Confusion Matrix for VEP](https://github.com/Unknownerror-404/Ensembl_VEP_and_EVO2_Benchmark/blob/main/assets/cm_VEP.png)
 
 ### 2. Evo-2
 
