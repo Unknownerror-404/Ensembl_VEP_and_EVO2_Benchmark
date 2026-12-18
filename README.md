@@ -81,7 +81,7 @@ In our benchmarks we use the VCF representation of GRCh38.p14 as provided by Cli
 
 After normalising the results, we extracted the PolyPhen scores. The following scatter plot shows the distribution of the first 1000 samples as provided by VEP.
 
-![Architecture for dataflow of working]()
+![Architecture for dataflow of working](https://github.com/Unknownerror-404/Ensembl_VEP_and_EVO2_Benchmark/blob/main/assets/VEP_Calls.png)
 
 ### 2. Evo-2 Model
 
@@ -92,7 +92,7 @@ As with the API calls used for VEP above, we used zero-shot scoring to obtain th
 3. Compute the difference between the log-likelihoods of the alt and ref sequences to produce a delta score (`log P(alt) − log P(ref)`).
 4. This delta score is indicative of the disruptiveness of the substitution: values near 0 are less disruptive, and more negative values are more disruptive.
 
-![Architecture detailing the processing]()
+![Architecture detailing the processing](https://github.com/Unknownerror-404/Ensembl_VEP_and_EVO2_Benchmark/blob/main/assets/EVO-2_Calls.png)
 
 ---
 
