@@ -112,13 +112,16 @@ From the initial readings of roughly 1000–2000 data points we obtained the fol
 
 Benchmarking for PolyPhen VEP was conducted by comparing the results produced against those provided by the ClinVar dataset. The following results were obtained:
 
-| Evaluation Criteria | Obtained Value |
-|:-------------------:|:---------------|
-| Precision           | --             |
-| Recall              | --             |
-| Accuracy            | --             |
-| AUC                 | --             |
-| F1-Score            | --             |
+| Evaluation Criteria | Obtained Value     |
+|:-------------------:|:-------------------|
+| Precision           | 0.6278             |
+| Recall              | 0.8694             |
+| Accuracy            | 0.8038             |
+| Specificity         | 0.7752             |
+| F1-Score            | 0.7291             |
+
+With confusion matrix as follows:
+![Confusion Matrix for VEP]()
 
 ### 2. Evo-2
 
@@ -131,3 +134,6 @@ Benchmarking for Evo-2 was conducted by comparing the results produced against t
 | Accuracy            | --             |
 | AUC                 | --             |
 | F1-Score            | --             |
+
+With confusion matrix as follows:
+![Confusion Matrix for Evo-2]()
